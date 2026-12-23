@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Ruang Seduh
 
-# Run and deploy your AI Studio app
+Sistem E-Commerce Cafe Ruang Seduh Berbasis Web.
 
-This contains everything you need to run your app locally.
+## Deskripsi
+Ruang Seduh merupakan aplikasi pemesanan menu cafe berbasis web
+yang memungkinkan pelanggan melakukan pemesanan melalui QR Code
+di meja tanpa harus mengantre di kasir.
 
-View your app in AI Studio: https://ai.studio/apps/92f795b7-41e5-4703-b42f-6e4578ce9ba8
+## Teknologi
+- Laravel
+- React
+- TypeScript
+- MySQL
+- Tailwind CSS
 
-## Run Locally
+## Fitur
+- Pemesanan menu melalui QR Code
+- Keranjang belanja
+- Checkout pesanan
+- Pembayaran
+- Dashboard admin
+- Pengelolaan menu dan pesanan
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Pengembang
+Proyek ini dikembangkan untuk memenuhi tugas perkuliahan.
