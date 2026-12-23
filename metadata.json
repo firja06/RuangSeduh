@@ -1,0 +1,6 @@
+{
+  "name": "Ruang Seduh",
+  "description": "Sistem pemesanan menu cafe modern berbasis QR meja dan manajemen operasional untuk Ruang Seduh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

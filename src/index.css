@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --rs-bg: #EBF5EE;
+    --rs-surface: #FFFFFF;
+    --rs-accent: #698F3F;
+    --rs-accent-hover: #567633;
+    --rs-indigo: #283044;
+    --rs-indigo-muted: #556073;
+    --rs-khaki: #BFA89E;
+    --rs-bronze: #DC9E82;
+    --rs-border: #D8CFCB;
+    --rs-surface-tint: #F5FAF6;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #EBF5EE;
+    color: #283044;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    background-color: #EBF5EE;
+    color: #283044;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pb-safe-modal {
+  padding-bottom: calc(1.375rem + env(safe-area-inset-bottom, 0px));
+}
+
+@keyframes rs-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.45);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes rs-confetti {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -18px, 0) rotate(0deg) scale(0.7);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--confetti-dx, 0px), 240px, 0) rotate(var(--confetti-rot, 320deg)) scale(1);
+  }
+}
+
+.animate-rs-pop {
+  animation: rs-pop 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-rs-confetti {
+  animation: rs-confetti var(--confetti-dur, 1.9s) cubic-bezier(0.2, 0.75, 0.3, 1) var(--confetti-delay, 0s) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rs-pop,
+  .animate-rs-confetti {
+    animation: none !important;
+  }
+}

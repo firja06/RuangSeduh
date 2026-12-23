@@ -1,0 +1,42 @@
+# Environment dan file rahasia
+.env*
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Build output
+/build/
+/dist/
+/public/build/
+
+# Cache dan hasil pengujian
+/bootstrap/cache/*.php
+/storage/*.key
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+/storage/logs/
+/coverage/
+
+# Data lokal
+/data/
+
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Log
+*.log
+
+/storage/framework/views/*
+/storage/logs/*
+
+# Google AI Studio temporary artifacts
+/.aistudio/
+
+# Temporary AI Studio assets
+/public/assets/aistudio/
